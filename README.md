@@ -1,8 +1,24 @@
-# Taller para KDE Plasma
-
-Un escritorio de cobre y madera para Linux. Incluye una panorámica que se recorta según tus pantallas, una barra flotante, un Cuaderno con los accesos del Taller y una Mesa para preparar y revisar encargos. La Voz transcribe y sintetiza español en local con Whisper y Piper. Gemma puede preparar planes y prototipos que el servicio de agentes ejecuta tras la confirmación correspondiente.
+<div align="center">
+  <img src="assets/icono-taller.png" width="82" alt="Emblema del Taller">
+  <h1>Taller para KDE Plasma</h1>
+  <p>Un escritorio de cobre y madera con voz local, agentes y herramientas para Linux.</p>
+  <p><a href="#instalar">Instalación</a> · <a href="#probar-el-taller">Órdenes de ejemplo</a> · <a href="#recursos-y-licencias">Licencias</a></p>
+</div>
 
 ![Panorámica original del Taller](payload/share/taller/panorama.png)
+
+| En el escritorio | En el Taller |
+| --- | --- |
+| Fondo panorámico y barra adaptada a HDMI o portátil | Voz local en español mediante Whisper y Piper |
+| Cuaderno de accesos y atajos | Mesa compartida de agentes y encargos |
+| Rueda de cobre y gestión de ventanas | Forja para Python, JavaScript y Lua |
+
+<details>
+<summary>Ver el Cuaderno y la Mesa en el escritorio</summary>
+
+![Cuaderno y Mesa de encargos juntos en el panel derecho](assets/cuaderno-y-mesa.png)
+
+</details>
 
 ## Requisitos
 
