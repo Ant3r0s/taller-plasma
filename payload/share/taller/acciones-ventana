@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -u
+if ! result=$(/usr/bin/python "$HOME/.local/share/taller/mesas.py" ventana "$@" 2>&1); then
+    notify-send -a Taller -i taller-ventana 'Ventana' "$result"
+fi

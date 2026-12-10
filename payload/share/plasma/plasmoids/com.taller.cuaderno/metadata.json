@@ -1,0 +1,11 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "com.taller.cuaderno",
+    "Name": "Cuaderno del Taller",
+    "Description": "Manual, herramientas y localizador de ventanas",
+    "Icon": "taller-cuaderno",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

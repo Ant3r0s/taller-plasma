@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+name="$1"
+source_file="$2"
+kwin=(/usr/bin/qdbus6 org.kde.KWin /Scripting)
+deadline=$((SECONDS + 15))
+until loaded=$("${kwin[@]}" org.kde.kwin.Scripting.isScriptLoaded "$name" 2>/dev/null); do
+    if (( SECONDS >= deadline )); then
+        printf 'KWin no publicó su interfaz de scripts a tiempo.\n' >&2
+        exit 1
+    fi
+    sleep 0.25
+done
+if [[ "$loaded" == true ]]; then exit 0; fi
+handle=$("${kwin[@]}" org.kde.kwin.Scripting.loadScript "$source_file" "$name")
+[[ "$handle" =~ ^[0-9]+$ ]]
+if ! /usr/bin/qdbus6 org.kde.KWin "/Scripting/Script$handle" org.kde.kwin.Script.run; then
+    "${kwin[@]}" org.kde.kwin.Scripting.unloadScript "$name" >/dev/null || true
+    exit 1
+fi

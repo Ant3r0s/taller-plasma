@@ -1,0 +1,7 @@
+[Unit]
+Description=Taller · Invocar escucha desde el teclado
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/systemd-run --user --collect --slice=app.slice /usr/bin/python %h/.local/share/taller/assistant.py --listen
+TimeoutStartSec=5s

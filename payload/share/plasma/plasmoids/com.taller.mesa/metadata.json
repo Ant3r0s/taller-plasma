@@ -1,0 +1,11 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+  "KPlugin": {
+    "Id": "com.taller.mesa",
+    "Name": "Mesa de encargos",
+    "Description": "Estado de los agentes locales",
+    "Icon": "taller-agentes",
+    "Version": "1.0"
+  },
+  "X-Plasma-API-Minimum-Version": "6.0"
+}

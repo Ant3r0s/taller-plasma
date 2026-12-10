@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Archivo del Taller
+Exec=/usr/bin/python @TALLER_HOME@/.local/share/taller/archive.py
+Icon=@TALLER_HOME@/.local/share/icons/Taller/scalable/apps/taller-archivo.svg
+Categories=Utility;

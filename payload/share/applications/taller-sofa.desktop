@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Escena Sofá
+Exec=/usr/bin/python @TALLER_HOME@/.local/share/taller/workspace.py scene sofa
+Icon=@TALLER_HOME@/.local/share/icons/Taller/scalable/apps/taller-sofa.svg
+Categories=Utility;

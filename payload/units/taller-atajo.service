@@ -1,0 +1,13 @@
+[Unit]
+Description=Taller · Registrar el atajo de voz en KWin
+After=plasma-kwin_wayland.service
+PartOf=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.local/share/taller/register-voice
+RemainAfterExit=true
+TimeoutStartSec=25s
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Escena Curro
+Exec=/usr/bin/python @TALLER_HOME@/.local/share/taller/workspace.py scene curro
+Icon=@TALLER_HOME@/.local/share/icons/Taller/scalable/apps/taller-curro.svg
+Categories=Utility;

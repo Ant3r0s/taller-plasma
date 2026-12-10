@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Diagnóstico del Taller
+Exec=/usr/bin/python @TALLER_HOME@/.local/share/taller/health.py
+Icon=@TALLER_HOME@/.local/share/icons/Taller/scalable/apps/taller-diagnostico.svg
+Categories=Utility;

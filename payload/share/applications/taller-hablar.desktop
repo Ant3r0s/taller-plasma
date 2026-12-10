@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Escuchar · Taller
+Exec=/usr/bin/python @TALLER_HOME@/.local/share/taller/assistant.py --listen
+Icon=taller-voz
+NoDisplay=true

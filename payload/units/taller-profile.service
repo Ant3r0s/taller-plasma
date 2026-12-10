@@ -1,0 +1,8 @@
+[Unit]
+Description=Taller · Recolocar escritorio al cambiar de pantalla
+After=plasma-plasmashell.service
+PartOf=graphical-session.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python %h/.local/share/taller/profile.py

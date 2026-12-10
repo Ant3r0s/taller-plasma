@@ -1,0 +1,8 @@
+[Unit]
+Description=Taller · Rueda de cobre bajo el cursor
+After=plasma-kwin_wayland.service
+PartOf=graphical-session.target
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/python %h/.local/share/taller/rueda.py

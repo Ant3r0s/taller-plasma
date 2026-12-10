@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><meta charset="utf-8"><title>Cuaderno del Taller</title>
+<style>
+body { color: #f0dfc2; background: #302b22; font-size: 13px; margin: 15px; }
+h2 { color: #e7bc89; font-family: 'DejaVu Serif'; font-size: 19px; margin-top: 20px; }
+code { color: #f0d09a; background: #403526; font-size: 13px; }
+p, li { margin-bottom: 8px; }
+</style></head>
+<body>
+<h2>Entrar al Taller</h2>
+<p>El icono de Taller en la barra abre el menú. Pulsa <b>Manual</b> o busca <b>Cuaderno</b>. Desde el propio fondo, usa la placa con <b>Manual</b>, <b>Herramientas</b> y <b>Ventanas</b>. Pulsa <b>Windows + D</b> para ver el fondo cuando lo tapen otras ventanas.</p>
+<p><b>Windows + Alt + V</b> abre Voz del Taller y escucha. <b>Windows + Alt + W</b> abre la Rueda de cobre bajo el cursor. Desde la rueda puedes mover la ventana anterior, controlar el volumen, capturar una zona, arrancar una escena o abrir agentes.</p>
+<p>En la voz, <b>Interrumpir</b> corta la respuesta. Prueba los timbres <b>Cobre</b> y <b>Arcilla</b> con <b>Probar voz</b>. <b>Gemma 4 E2B</b> conversa y prepara encargos en local. Si instalaste <b>Qwen 2B</b>, puede preparar los pasos cuando queda poca memoria. Las órdenes reconocidas van directamente al agente correspondiente. La conversación se conserva mientras la ventana siga abierta.</p>
+<p>La <b>Voz del Taller</b> es la entrada por voz o texto para conversar y hacer encargos. La <b>Mesa de encargos</b> permite enviar órdenes por escrito y ver el estado y el resultado de los agentes. <b>Nueva conversación</b> borra los globos y la memoria del chat. Los encargos que ya están en la Mesa se gestionan ahí por su número.</p>
+<p>El puntero da el foco a la ventana que estás señalando. Las demás se vuelven ligeramente translúcidas. Puedes seguir usando Alt+Tab para cambiar de ventana con el teclado.</p>
+<h2>Con HDMI y con el portátil solo</h2>
+<p><b>Con HDMI.</b> El Cuaderno y la Mesa de encargos forman una columna a la derecha del monitor externo. La barra del Taller acompaña a los widgets. <b>Mesas guardadas</b> recuerda el tamaño, pantalla y escritorio de las ventanas abiertas.</p>
+<p><b>Solo portátil.</b> Los dos widgets pasan a la derecha del portátil y todas las herramientas quedan en una barra. <b>Registro</b> abre la vista detallada de la misma Mesa. Si una mesa guardada apunta al HDMI y está desconectado, las ventanas recuperadas se colocan en el portátil.</p>
+<h2>Nuevo · Localizar ventanas</h2>
+<p>Pulsa <b>Ventanas</b> en el fondo, entra en <b>Localizar ventanas</b> en este Cuaderno o busca <b>Localizar ventanas</b> en el menú Taller. Escribe parte del título o de la aplicación, por ejemplo <code>Chrome</code>, o añade <code>HDMI</code> para filtrar por monitor.</p>
+<p>Verás las ventanas abiertas, incluidas las minimizadas, con su pantalla y escritorio. Pulsa <b>Intro</b> o <b>Traer aquí</b> para traer la seleccionada al escritorio y monitor activos. En el portátil solo, el destino es su pantalla. <b>Actualizar</b> vuelve a consultar las ventanas abiertas.</p>
+<h2>Órdenes para los agentes</h2>
+<p>Para combinar hasta <b>ocho pasos</b>, abre <b>Voz del Taller</b> y di <code>Prepara un encargo: quiero escuchar jazz en YouTube y saber si el wifi está bien</code>. Por escrito puedes pulsar <b>Preparar plan</b>. La Voz te lee el plan y lo deja pendiente en la Mesa. Responde <code>Confirmo el encargo</code>, <code>Sí, adelante</code> o <code>Cancelo el encargo</code>. También puedes indicar el número de la tarea.</p>
+<p><b>Puesta a punto del Taller.</b> Di <code>Prepara un encargo: puesta a punto del Taller</code>. La rutina combina la escena Curro con las consultas de Wi-Fi, disco, sistema y contenedores. La escena usa la distribución que corresponda a las pantallas conectadas.</p>
+<p><b>Git.</b> <code>Estado Git de ~/Documents/mi-repo</code> consulta la rama y los cambios de un repositorio. También puedes combinarlo en un plan con la escena Curro, búsquedas, documentos, diagnósticos y el listado de contenedores.</p>
+<h2>Forja · Python, JavaScript y Lua</h2>
+<p>La Voz y la Mesa preparan los mismos proyectos y planes. Di o escribe <code>Crea una carpeta llamada Conversor, dentro un script en JavaScript para convertir metros a centímetros. Muéstrame el código y ejecútalo</code>. Revisa el código en la Voz o en <b>Registro</b> de la Mesa. <code>Confirmo el encargo</code> guarda el proyecto en <code>~/Documents/Taller/Proyectos</code> y ejecuta una prueba aislada. Si la carpeta ya existe, elige otro nombre.</p>
+<p><b>Comparador de presupuestos.</b> Pide <code>Crea una carpeta llamada Comparativa, dentro un script en Python que compare mis presupuestos y genere un informe</code>. Usa <b>Adjuntar CSV</b> en la Voz o añade las rutas entre comillas en la Mesa. Los CSV pueden usar coma o punto y coma. Las columnas son <code>proveedor</code>, <code>precio_base</code>, <code>envio</code> e <code>iva_pct</code>. El IVA se aplica al precio base y luego se suma el envío. El informe muestra precios ordenados y ahorro frente al proveedor más caro. Puedes empezar con datos de ejemplo.</p>
+<p>La Voz lee el resumen de cada propuesta. El código se queda en pantalla para revisarlo y copiarlo.</p>
+<p>Prueba estas frases por voz o escríbelas en la <b>Mesa de encargos</b>.</p>
+<ul>
+<li><b>Navegante</b> · <code>Abre Chrome y busca en YouTube jazz</code> · <code>Busca 20 minutos en YT</code> · <code>Abre el 20 Minutos</code> abre la portada del periódico.</li>
+<li><b>Archivo</b> · <code>Lista carpeta ~/Documents</code> · <code>Crea carpeta ~/Documents/Prueba</code> · <code>Procesa la bandeja</code></li>
+<li><b>Operador</b> · <code>Lista mis contenedores</code> · <code>Abre el contenedor NOMBRE</code> · <code>Para el contenedor NOMBRE</code></li>
+<li><b>Vigía</b> · <code>Estado del wifi</code> · <code>Estado del sistema</code> · <code>Estado del disco</code></li>
+<li><b>Sonido</b> · <code>Pausa la música</code> · <code>Siguiente canción</code> · <code>Pon el volumen al 30</code></li>
+<li><b>Lector</b> · <code>Busca en mis documentos inventario</code> · <code>Lee archivo RUTA</code>. Configura las carpetas consultadas en <b>Archivo del Taller</b>.</li>
+</ul>
+<p><code>Quién está trabajando</code> muestra los agentes activos. <code>Último resultado</code> recupera su última respuesta. Cuando una tarea pida confirmación, usa <code>Confirma tarea N</code> o <code>Cancela tarea N</code> con el número del encargo.</p>
+<h2>Herramientas</h2>
+<p>La pestaña <b>Herramientas</b> lista los lanzadores del Taller instalados. Puedes buscarlos y abrirlos con <b>Intro</b>. Ahí están las Mesas guardadas, el Archivo, el Diagnóstico, Versiones y las escenas Curro y Sofá.</p>
+</body></html>

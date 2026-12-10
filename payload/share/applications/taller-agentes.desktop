@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Taller de agentes
+Exec=@TALLER_HOME@/.local/bin/taller-agentes
+Icon=@TALLER_HOME@/.local/share/icons/Taller/scalable/apps/taller-agentes.svg
+Categories=Utility;
+StartupNotify=true

@@ -1,0 +1,10 @@
+{
+  "KPlugin": {
+    "Name": "Taller",
+    "Description": "Cobre, oliva y crema",
+    "Id": "taller",
+    "License": "LGPL-2.1-or-later",
+    "Version": "1.0"
+  },
+  "X-Plasma-API": "5.0"
+}

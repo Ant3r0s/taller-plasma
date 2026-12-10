@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -euo pipefail
+data="$HOME/.local/share/taller"
+exec "$data/register-kwin-script" taller-voz-atajo "$data/shortcut.js"

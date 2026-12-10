@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Mesas guardadas
+Exec=/usr/bin/python @TALLER_HOME@/.local/share/taller/mesas.py
+Icon=@TALLER_HOME@/.local/share/icons/Taller/scalable/apps/taller-mesas.svg
+Categories=Utility;

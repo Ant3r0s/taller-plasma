@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Versiones del Taller
+Exec=/usr/bin/python @TALLER_HOME@/.local/share/taller/versions.py
+Icon=@TALLER_HOME@/.local/share/icons/Taller/scalable/apps/taller-versiones.svg
+Categories=Utility;

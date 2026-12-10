@@ -1,0 +1,10 @@
+[Unit]
+Description=Taller · Observar la configuración de pantallas
+PartOf=graphical-session.target
+
+[Timer]
+OnActiveSec=15s
+OnUnitInactiveSec=15s
+
+[Install]
+WantedBy=graphical-session.target

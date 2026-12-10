@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Rueda de cobre
+Exec=/usr/bin/python @TALLER_HOME@/.local/share/taller/rueda.py
+Icon=@TALLER_HOME@/.local/share/icons/Taller/scalable/apps/taller-rueda.svg
+Categories=Utility;

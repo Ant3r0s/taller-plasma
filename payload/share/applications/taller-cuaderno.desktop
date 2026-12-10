@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Cuaderno del Taller
+GenericName=Manual, comandos y herramientas
+Comment=Guía del escritorio, voz, agentes, atajos y pantallas
+Exec=/usr/bin/python @TALLER_HOME@/.local/share/taller/cuaderno.py
+Icon=taller-cuaderno
+Categories=Utility;
+Terminal=false
+StartupWMClass=taller-cuaderno

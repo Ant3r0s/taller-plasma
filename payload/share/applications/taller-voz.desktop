@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Voz del Taller
+Exec=/usr/bin/python @TALLER_HOME@/.local/share/taller/assistant.py
+Icon=@TALLER_HOME@/.local/share/icons/Taller/scalable/apps/taller-voz.svg
+Categories=Utility;
