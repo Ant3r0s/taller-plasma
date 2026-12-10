@@ -1,8 +1,8 @@
 <div align="center">
-  <img src="assets/icono-taller.png" width="82" alt="Emblema del Taller">
+  <img src="assets/avatar-taller.jpg" width="90" alt="Autómata de cobre del Taller">
   <h1>Taller para KDE Plasma</h1>
   <p>Un escritorio de cobre y madera con voz local, agentes y herramientas para Linux.</p>
-  <p><a href="#instalar">Instalación</a> · <a href="#probar-el-taller">Órdenes de ejemplo</a> · <a href="#recursos-y-licencias">Licencias</a></p>
+  <p><a href="https://github.com/Ant3r0s/taller-plasma/releases/latest">Descargar Taller</a> · <a href="#demo">Ver demo</a> · <a href="#instalar">Instalación</a> · <a href="#probar-el-taller">Órdenes de ejemplo</a></p>
 </div>
 
 ![Panorámica original del Taller](payload/share/taller/panorama.png)
@@ -20,6 +20,12 @@
 
 </details>
 
+## Demo
+
+[![Voz y Mesa de encargos preparando un comparador](assets/demo-taller.webp)](https://github.com/Ant3r0s/taller-plasma/releases/download/v0.1.0/taller-demo.mp4)
+
+[Ver el vídeo de 31 segundos](https://github.com/Ant3r0s/taller-plasma/releases/download/v0.1.0/taller-demo.mp4). La Voz transcribe un audio de ejemplo, Lector localiza su documento y Forja crea un informe después de revisar y confirmar el código. Las ventanas son capturas de la aplicación con datos de demostración.
+
 ## Requisitos
 
 - KDE Plasma 6 en Wayland, con KWin, Qt 6 y Systemd de usuario. El escritorio de origen usaba CachyOS. Comprueba los nombres de los paquetes para tu distribución.
@@ -29,21 +35,14 @@
 
 ## Instalar
 
-```bash
-git clone https://github.com/Ant3r0s/taller-plasma.git
-cd taller-plasma
-python3 install.py --dry-run
-python3 install.py --activate
-bash tools/install-models.sh
-```
-
-`--activate` instala y activa el servicio de agentes y los atajos en tu sesión. Se puede usar la Mesa con órdenes directas mientras se descargan los modelos. El instalador conserva una copia de los archivos que sustituye en `~/.local/state/taller/instalacion`.
-
-Para aplicar el tema, fondo, barra y widgets:
+Descarga el archivo `.tar.gz` o el ZIP en la [página de releases](https://github.com/Ant3r0s/taller-plasma/releases/latest), descomprímelo y abre una terminal dentro de su carpeta. Como alternativa puedes clonar el repositorio.
 
 ```bash
-python3 install.py --desktop
+bash instalar.sh --simular
+bash instalar.sh --escritorio --modelos
 ```
+
+El primer comando lista los archivos. El segundo comprueba dependencias, activa los agentes, aplica el escritorio y descarga los modelos. Puedes ejecutar `bash instalar.sh` para activar solo el Taller, `bash instalar.sh --escritorio` para añadir el tema o `bash instalar.sh --modelos` para incorporar los modelos. Se puede usar la Mesa con órdenes directas mientras se descargan. Las copias de archivos previos se guardan en `~/.local/state/taller/instalacion`.
 
 La barra del Taller se añade como panel propio. Desde el modo de edición de Plasma puedes mover o retirar tus otros paneles. Con HDMI, el Cuaderno y la Mesa se colocan a la derecha del monitor externo. Con una sola pantalla quedan a la derecha de esa pantalla. El temporizador de usuario comprueba la topología cada 15 segundos.
 
